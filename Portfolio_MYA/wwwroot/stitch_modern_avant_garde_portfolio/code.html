@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>M. Yusuf Aktan | Portfolyo</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: EB Garamond (Headlines) & Manrope (Body) -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#504840",
+                        "primary-fixed": "#fbe8d8",
+                        "inverse-primary": "#f0a878",
+                        "on-primary-fixed-variant": "#8a4518",
+                        "surface": "#faf5ee",
+                        "secondary-fixed": "#eae2da",
+                        "on-surface": "#3a302a",
+                        "tertiary-container": "#d47070",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#c2652a",
+                        "on-primary-container": "#fbe8d8",
+                        "primary-fixed-dim": "#f0a878",
+                        "secondary": "#78706a",
+                        "surface-variant": "#ece6dc",
+                        "on-tertiary": "#ffffff",
+                        "error": "#c0392b",
+                        "surface-bright": "#faf5ee",
+                        "primary-container": "#e08850",
+                        "on-secondary-fixed": "#2a2420",
+                        "inverse-surface": "#3a302a",
+                        "surface-container-low": "#f6f0e8",
+                        "surface-container": "#f2ece4",
+                        "outline-variant": "#d8d0c8",
+                        "secondary-container": "#eae2da",
+                        "primary": "#c2652a",
+                        "on-tertiary-container": "#3a2020",
+                        "on-primary": "#ffffff",
+                        "on-background": "#3a302a",
+                        "secondary-fixed-dim": "#cec6be",
+                        "tertiary": "#8c3c3c",
+                        "surface-container-high": "#ece6dc",
+                        "error-container": "#fce4e0",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#2e1515",
+                        "on-secondary": "#ffffff",
+                        "background": "#faf5ee",
+                        "tertiary-fixed": "#fce0e0",
+                        "on-secondary-container": "#605850",
+                        "tertiary-fixed-dim": "#e8a0a0",
+                        "on-error-container": "#7a1a10",
+                        "on-tertiary-fixed-variant": "#6e3030",
+                        "outline": "#9a9088",
+                        "inverse-on-surface": "#faf5ee",
+                        "surface-container-highest": "#e6e0d6",
+                        "surface-dim": "#dcd6cc",
+                        "on-surface-variant": "#605850",
+                        "on-primary-fixed": "#401a08"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["EB Garamond", "serif"],
+                        "display": ["EB Garamond", "serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    },
+                    "fontSize": {}
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.filled {
+            font-variation-settings: 'FILL' 1, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Shell from Shared Components JSON -->
+<nav class="bg-surface/90 dark:bg-surface-container-high/90 fixed top-0 w-full border-b border-outline-variant/60 shadow-sm z-50 backdrop-blur-md transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<!-- Brand -->
+<a class="font-headline text-2xl font-bold text-primary dark:text-primary-fixed tracking-tight" href="#">
+                M. Yusuf Aktan
+            </a>
+<!-- Desktop Links -->
+<div class="hidden md:flex space-x-8 items-center font-body text-sm tracking-wide">
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary pb-1" href="#deneyim">Deneyim</a>
+<a class="text-on-surface-variant dark:text-on-secondary-fixed-variant hover:bg-primary-fixed/20 hover:text-primary dark:hover:text-primary-fixed-dim transition-all py-1 px-2 rounded-md" href="#projeler">Projeler</a>
+<a class="text-on-surface-variant dark:text-on-secondary-fixed-variant hover:bg-primary-fixed/20 hover:text-primary dark:hover:text-primary-fixed-dim transition-all py-1 px-2 rounded-md" href="#iletisim">İletişim</a>
+</div>
+<!-- Trailing Action -->
+<div class="hidden md:block">
+<a class="inline-flex items-center justify-center px-6 py-2.5 bg-primary text-on-primary rounded-lg font-body text-sm font-medium hover:bg-surface-tint transition-colors shadow-[0_2px_16px_rgba(58,48,42,0.04)]" href="#">
+                    CV İndir
+                </a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="pt-40 pb-24 px-8 md:px-16 max-w-7xl mx-auto flex flex-col items-center text-center">
+<div class="w-24 h-24 mb-8 rounded-full overflow-hidden border border-outline-variant/60 shadow-[0_2px_16px_rgba(58,48,42,0.04)]">
+<img alt="Portre" class="w-full h-full object-cover" data-alt="A sophisticated, high-end professional portrait of a male designer. Shot with warm, editorial lighting against a minimalist warm linen background. The subject is wearing a simple, elegant textured sweater in dusty rose or burnt sienna tones. The mood is calm, confident, and artistic, perfectly matching a warm minimalist Sahara aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCii738azUwRcWFqPxPyne3NFKBdLTHIwxKTCkldC79phT7wRMeOjU3MPgTgTEdXsnIkfNarRqdwQ0OUOdRswvcAR8h1iWj3JS-Y1W8CglLKkLPkfoCledemcPXQ0AsMHMMbkyAFuuXB20Fl7NYf7964yuyKGxKQOiPLA5uDyZ0p9gbDc4eWYRrRNsK_JRzky7DNNPsEp5pYo3cAwJcwNEaFGyjo1rGQWXBMNbiVcC_5cJ-wkc2mgX3JZGhhAmICc4AJIqGqZ9RfT72"/>
+</div>
+<h1 class="font-headline text-5xl md:text-7xl lg:text-8xl text-on-surface tracking-tight leading-tight mb-6">
+            Zarif Deneyimler <br/><span class="italic text-primary">&amp;</span> Temiz Kod
+        </h1>
+<p class="font-body text-lg md:text-xl text-on-surface-variant max-w-2xl mx-auto font-light leading-relaxed mb-12">
+            Ben Muhammet Yusuf Aktan. Kıdemli Tasarımcı ve Geliştiriciyim. Sıcak minimalizm ve kusursuz tipografi ile dijital ürünler inşa ediyorum.
+        </p>
+<div class="flex gap-4">
+<a class="px-8 py-3 bg-primary text-on-primary rounded-lg font-body text-sm tracking-wide font-medium hover:bg-surface-tint transition-all shadow-[0_2px_16px_rgba(58,48,42,0.04)]" href="#projeler">
+                İşlerimi Gör
+            </a>
+<a class="px-8 py-3 bg-transparent border border-outline-variant text-on-surface rounded-lg font-body text-sm tracking-wide font-medium hover:bg-surface-container transition-all" href="#iletisim">
+                Benimle Çalışın
+            </a>
+</div>
+</header>
+<!-- Experience & About -->
+<section class="py-24 bg-surface-container-low border-y border-outline-variant/60" id="deneyim">
+<div class="max-w-5xl mx-auto px-8 md:px-16">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-16">
+<!-- About -->
+<div class="md:col-span-5">
+<h2 class="font-headline text-3xl md:text-4xl text-on-surface mb-6">Hakkımda</h2>
+<p class="font-body text-base text-on-surface-variant leading-relaxed mb-6">
+                        Dijital dünyada estetik ve işlevselliğin kesiştiği noktada duruyorum. 8 yılı aşkın süredir, karmaşık problemleri sade, sıcak ve kullanıcı odaklı çözümlere dönüştürüyorum. 
+                    </p>
+<p class="font-body text-base text-on-surface-variant leading-relaxed">
+                        Tasarım felsefem, gereksiz unsurları arındırarak içeriğin nefes almasını sağlamak üzerine kurulu. "Güneşte pişmiş sadelik" anlayışıyla, her pikselde lüks bir editoryal his yaratmayı hedefliyorum.
+                    </p>
+</div>
+<!-- Timeline -->
+<div class="md:col-span-7">
+<h2 class="font-headline text-3xl md:text-4xl text-on-surface mb-8">Deneyim</h2>
+<div class="space-y-12">
+<!-- Item 1 -->
+<div class="relative pl-8 border-l border-outline-variant/60">
+<div class="absolute -left-1.5 top-2 w-3 h-3 rounded-full bg-primary ring-4 ring-surface-container-low"></div>
+<span class="font-body text-sm text-primary font-bold tracking-widest uppercase mb-1 block">2021 — Günümüz</span>
+<h3 class="font-headline text-2xl text-on-surface mb-1">Kıdemli Ürün Tasarımcısı</h3>
+<p class="font-body text-sm text-tertiary mb-3">Studio Sahara, İstanbul</p>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                                Global lüks markalar için e-ticaret platformları ve kurumsal kimlik sistemleri tasarladım ve yönettim. Dönüşüm oranlarında %40 artış sağlandı.
+                            </p>
+</div>
+<!-- Item 2 -->
+<div class="relative pl-8 border-l border-outline-variant/60">
+<div class="absolute -left-1.5 top-2 w-3 h-3 rounded-full bg-surface-dim ring-4 ring-surface-container-low"></div>
+<span class="font-body text-sm text-on-surface-variant font-medium tracking-widest uppercase mb-1 block">2018 — 2021</span>
+<h3 class="font-headline text-2xl text-on-surface mb-1">Arayüz Geliştirici &amp; Tasarımcı</h3>
+<p class="font-body text-sm text-on-surface-variant mb-3">MinimalTech, Uzaktan</p>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                                Finansal teknolojiler alanında karmaşık veri panellerini, temiz ve anlaşılır kullanıcı arayüzlerine dönüştürdüm.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Yetenekler -->
+<section class="py-24 px-8 md:px-16 max-w-7xl mx-auto" id="yetenekler">
+<div class="mb-16 flex flex-col items-center text-center border-b border-outline-variant/60 pb-8">
+<h2 class="font-headline text-4xl md:text-5xl text-on-surface mb-4">Yetenekler</h2>
+<p class="font-body text-base text-on-surface-variant max-w-2xl">Fikirleri hayata geçirirken kullandığım araçlar ve uzmanlık alanlarım.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="p-8 rounded-xl bg-surface-container-low border border-outline-variant/30 shadow-[0_2px_16px_rgba(58,48,42,0.04)]">
+<div class="w-12 h-12 rounded-full bg-primary-fixed/50 flex items-center justify-center mb-6 text-primary">
+<span class="material-symbols-outlined">design_services</span>
+</div>
+<h3 class="font-headline text-2xl text-on-surface mb-3">UI/UX Tasarımı</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">Kullanıcı merkezli yaklaşımla, estetik ve fonksiyonelliği bir araya getiren sezgisel arayüzler tasarlıyorum.</p>
+</div>
+<div class="p-8 rounded-xl bg-surface-container-low border border-outline-variant/30 shadow-[0_2px_16px_rgba(58,48,42,0.04)]">
+<div class="w-12 h-12 rounded-full bg-primary-fixed/50 flex items-center justify-center mb-6 text-primary">
+<span class="material-symbols-outlined">code</span>
+</div>
+<h3 class="font-headline text-2xl text-on-surface mb-3">Arayüz Geliştirme</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">Modern web teknolojileri ile pixel-perfect, erişilebilir ve performans odaklı ön yüz kodlaması yapıyorum.</p>
+</div>
+<div class="p-8 rounded-xl bg-surface-container-low border border-outline-variant/30 shadow-[0_2px_16px_rgba(58,48,42,0.04)]">
+<div class="w-12 h-12 rounded-full bg-primary-fixed/50 flex items-center justify-center mb-6 text-primary">
+<span class="material-symbols-outlined">branding_watermark</span>
+</div>
+<h3 class="font-headline text-2xl text-on-surface mb-3">Marka Kimliği</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">Markaların hikayesini anlatan, akılda kalıcı ve bütünleşik görsel kimlik sistemleri oluşturuyorum.</p>
+</div>
+</div>
+</section>
+<!-- Selected Works (Bento Grid) -->
+<section class="py-24 px-8 md:px-16 max-w-7xl mx-auto bg-surface-container-lowest" id="projeler">
+<div class="mb-16 flex justify-between items-end border-b border-outline-variant/60 pb-6">
+<h2 class="font-headline text-4xl md:text-5xl text-on-surface">Seçilmiş İşler</h2>
+<a class="hidden md:inline-flex items-center gap-2 font-body text-sm font-medium text-primary hover:underline decoration-primary/30 transition-all" href="#">
+                Tümünü Gör <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[300px]">
+<!-- Project 1 (Large) -->
+<a class="md:col-span-8 md:row-span-2 group relative rounded-xl overflow-hidden shadow-[0_2px_16px_rgba(58,48,42,0.04)] bg-surface-container-lowest block" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="An editorial style interior design photography showing a warm minimalist living room. Golden hour sunlight casting elegant shadows on warm linen textures, terracotta vases, and elegant serif typography on a coffee table book. High end, luxurious, burnt sienna and warm gray tones." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuByhZVhH6Q-TtwE7ao70Xfe8Ay-N3eBD0-I3eQydn9hSo6zgO8lgrE7_0tv4yLSgYcjdM-L7ECNwMbNVWy7INWcnhGAviiY14Db-3DZZE2SFYmufvtCDuJBmNnUIa9w-RNOOmoqa5AkH7kpHRRkCMN7ngOb9I0qnHy989lc6rAwWyMEpvHK_TYXns9j-g4ZA9hbosRGYilBEMNQTl0HtNiGaj_TB8217771ntC8DwIxfX4AzTrXkqDjzE3j64zxbxLjDUIweXNnlPV3')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 via-on-background/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<span class="inline-block px-3 py-1 bg-surface/20 backdrop-blur-md rounded-full text-surface text-xs font-medium tracking-wider uppercase mb-3 border border-surface/30">E-Ticaret</span>
+<h3 class="font-headline text-3xl text-surface mb-2">Aura Lüks Ev Aletleri</h3>
+<p class="font-body text-sm text-surface-variant max-w-md">Kusursuz bir alışveriş deneyimi için baştan sona yeniden tasarlanan web ve mobil arayüzleri.</p>
+</div>
+</a>
+<!-- Project 2 (Small) -->
+<a class="md:col-span-4 md:row-span-1 group relative rounded-xl overflow-hidden shadow-[0_2px_16px_rgba(58,48,42,0.04)] bg-surface-container block border border-outline-variant/30" href="#">
+<div class="absolute inset-0 p-8 flex flex-col justify-end bg-surface-container-lowest transition-colors group-hover:bg-surface-container-low">
+<div class="w-12 h-12 rounded-full bg-primary-fixed/30 flex items-center justify-center mb-4 text-primary">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<span class="font-body text-xs text-primary font-bold tracking-widest uppercase mb-1 block">Editoryal</span>
+<h3 class="font-headline text-2xl text-on-surface">Kültür Dergisi</h3>
+</div>
+</a>
+<!-- Project 3 (Small) -->
+<a class="md:col-span-4 md:row-span-1 group relative rounded-xl overflow-hidden shadow-[0_2px_16px_rgba(58,48,42,0.04)] bg-surface-container block border border-outline-variant/30" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105 opacity-60" data-alt="A clean, minimalist UI mockup displayed on a sophisticated tablet device resting on a textured wooden table. The lighting is warm and natural, emphasizing the dusty rose and burnt sienna accent colors of the UI. The overall composition breathes editorial elegance." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAEf4SjVtMo8HrDMhm9oGpuHxF2399DPyfLQHYIRisnxC8Vjf-lULOceHC5hpsMsId8aMPCPuYVpAYjH9b3wQvo2a2575oUL-I1V5Ms3HSEMgyucVZkityB0MRcdueeL12X_Jje-v9DS49GfGmutvqUM1aLzozpJ0hipfZdD7sLZrLHuY5F6C16DarVGLtrPQjGEr5SJCfa4SXlpPTJA7ywWyPH9PBarhWhGKMM8GbDavGy22SkIX1AZn1k3NtmFZpXFlmVJ4jw7veO')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/90 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<span class="font-body text-xs text-primary-fixed font-bold tracking-widest uppercase mb-1 block">FinTech</span>
+<h3 class="font-headline text-xl text-surface">Lumina Cüzdan</h3>
+</div>
+</a>
+</div>
+</section>
+<!-- Hakkımda Söylenenler -->
+<section class="py-24 bg-surface-container-high border-y border-outline-variant/60">
+<div class="max-w-6xl mx-auto px-8 md:px-16 text-center">
+<h2 class="font-headline text-3xl md:text-4xl text-on-surface mb-16">Hakkımda Söylenenler</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl text-primary/40 mb-6">format_quote</span>
+<p class="font-headline text-xl md:text-2xl text-on-surface italic leading-relaxed mb-8">"Yusuf'un tasarıma olan yaklaşımı gerçekten benzersiz. Karmaşık iş süreçlerimizi inanılmaz derecede sade ve zarif bir arayüze dönüştürdü."</p>
+<div class="flex flex-col items-center">
+<h4 class="font-body text-base text-on-surface font-bold">Ayşe Yılmaz</h4>
+<span class="font-body text-sm text-on-surface-variant">CEO, Lumina FinTech</span>
+</div>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl text-primary/40 mb-6">format_quote</span>
+<p class="font-headline text-xl md:text-2xl text-on-surface italic leading-relaxed mb-8">"Detaylara verdiği önem ve tipografi konusundaki ustalığı, markamızın dijital yüzünü tamamen yeni bir lüks seviyeye taşıdı."</p>
+<div class="flex flex-col items-center">
+<h4 class="font-body text-base text-on-surface font-bold">Caner Demir</h4>
+<span class="font-body text-sm text-on-surface-variant">Kreatif Direktör, Aura</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Proje İsteği (İletişim) -->
+<section class="py-24 px-8 md:px-16 max-w-3xl mx-auto" id="iletisim">
+<div class="text-center mb-12">
+<h2 class="font-headline text-4xl md:text-5xl text-on-surface mb-4">Projeye Başlayalım</h2>
+<p class="font-body text-base text-on-surface-variant">Yeni bir vizyon oluşturmak veya mevcut projenizi bir üst seviyeye taşımak için benimle iletişime geçin.</p>
+</div>
+<form class="space-y-6 bg-surface-container-low p-8 md:p-12 rounded-2xl border border-outline-variant/60 shadow-[0_2px_16px_rgba(58,48,42,0.04)]">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block font-body text-sm font-medium text-on-surface mb-2" for="name">Ad Soyad</label>
+<input class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 font-body text-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all placeholder:text-on-surface-variant/50" id="name" placeholder="İsminiz" type="text"/>
+</div>
+<div>
+<label class="block font-body text-sm font-medium text-on-surface mb-2" for="email">E-posta</label>
+<input class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 font-body text-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all placeholder:text-on-surface-variant/50" id="email" placeholder="ornek@sirket.com" type="email"/>
+</div>
+</div>
+<div>
+<label class="block font-body text-sm font-medium text-on-surface mb-2" for="subject">Konu</label>
+<select class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 font-body text-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all" id="subject">
+<option>UI/UX Tasarım Projesi</option>
+<option>Web Geliştirme</option>
+<option>Marka Kimliği</option>
+<option>Diğer</option>
+</select>
+</div>
+<div>
+<label class="block font-body text-sm font-medium text-on-surface mb-2" for="message">Proje Detayları</label>
+<textarea class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 font-body text-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all placeholder:text-on-surface-variant/50 resize-none" id="message" placeholder="Projenizden bahsedin..." rows="5"></textarea>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary rounded-lg font-body text-sm tracking-wide font-bold hover:bg-surface-tint transition-all shadow-md" type="submit">
+            Mesaj Gönder
+        </button>
+</form>
+</section>
+<!-- Footer from Shared Components JSON -->
+<footer class="bg-surface-container-low dark:bg-surface-container-lowest w-full py-12 border-t border-outline-variant/60">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 max-w-7xl mx-auto gap-6">
+<div class="font-headline text-xl text-primary font-bold">
+                M. Yusuf Aktan
+            </div>
+<div class="flex space-x-6">
+<a class="font-body text-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary/30 transition-all opacity-90 hover:opacity-100" href="#">LinkedIn</a>
+<a class="font-body text-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary/30 transition-all opacity-90 hover:opacity-100" href="#">GitHub</a>
+<a class="font-body text-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary/30 transition-all opacity-90 hover:opacity-100" href="#">Medium</a>
+<a class="font-body text-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary/30 transition-all opacity-90 hover:opacity-100" href="#">Twitter</a>
+</div>
+<div class="font-body text-sm text-on-surface-variant">
+                © 2024 Muhammet Yusuf Aktan. Tüm Hakları Saklıdır.
+            </div>
+</div>
+</footer>
+</body></html>
