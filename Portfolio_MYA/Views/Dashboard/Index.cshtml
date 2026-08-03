@@ -1,0 +1,42 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/AdminLayout/Layout.cshtml";
+}
+
+
+<div class="mb-xl">
+    @* Stat Card *@
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+        <!-- Stat Card 1 -->
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-lg custom-shadow flex items-center justify-between">
+            <div>
+                <p class="text-on-surface-variant font-label-sm uppercase mb-xs">Toplam Proje</p>
+                <h3 class="font-display-sm text-display-sm text-on-surface">24</h3>
+            </div>
+            <div class="w-12 h-12 bg-primary-container/10 rounded-lg flex items-center justify-center">
+                <span class="material-symbols-outlined text-primary text-[32px]">files</span>
+            </div>
+        </div>
+        <!-- Stat Card 2 -->
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-lg custom-shadow flex items-center justify-between">
+            <div>
+                <p class="text-on-surface-variant font-label-sm uppercase mb-xs">Aktif Yayında</p>
+                <h3 class="font-display-sm text-display-sm text-on-surface">18</h3>
+            </div>
+            <div class="w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center">
+                <span class="material-symbols-outlined text-emerald-600 text-[32px]">check_circle</span>
+            </div>
+        </div>
+        <!-- Stat Card 3 -->
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-lg custom-shadow flex items-center justify-between">
+            <div>
+                <p class="text-on-surface-variant font-label-sm uppercase mb-xs">Yeni Mesajlar</p>
+                <h3 class="font-display-sm text-display-sm text-on-surface">06</h3>
+            </div>
+            <div class="w-12 h-12 bg-amber-100 rounded-lg flex items-center justify-center">
+                <span class="material-symbols-outlined text-amber-600 text-[32px]">chat_bubble</span>
+            </div>
+        </div>
+    </div>
+</div>

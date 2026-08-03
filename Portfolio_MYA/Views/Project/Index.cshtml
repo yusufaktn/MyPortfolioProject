@@ -1,0 +1,45 @@
+﻿@model List<Portfolio_MYA.Data.Project>
+@{
+    ViewData["Title"] = "Projelerim";
+    Layout = "~/Views/AdminLayout/Layout.cshtml";
+}
+
+<table class="table table-hover table-bordered">
+
+    <tr>
+        <th>Görsel</th>
+        <th>Proje Adı</th>
+        <th>Açıklama</th>
+        <th>Linkedin</th>
+        <th>Github</th>
+
+    </tr>
+
+    @foreach (var i in Model)
+    {
+        <tr>
+            <td>@i.ImageUrl</td>
+            <td>@i.ProjectName</td>
+            <td>@i.Description</td>
+            
+            <td>
+                @i.LinkedinUrl @if(i.LinkedinUrl==null){
+                <p class="alert-danger">Bulunamadı</p>
+            }
+        </td>
+        <td><a href="@i.GithubUrl" target="_blank" class="btn btn-outline-dark">Github Url</a></td>
+
+        <td>
+            <a href="/Project/DeleteProject/@i.ProjectId" class="btn btn-outline-danger">Sil</a>
+            <a href="/Project/UpdateProject/@i.ProjectId" class="btn btn-outline-info">Güncelle</a>
+
+        </td>
+
+    </tr>
+        }
+
+</table>
+
+<a href="/Project/CreateProject" class="btn btn-outline-dark">Yeni Proje Oluştur</a>
+
+

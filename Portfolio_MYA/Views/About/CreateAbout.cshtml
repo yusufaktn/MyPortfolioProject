@@ -1,0 +1,19 @@
+﻿@model Portfolio_MYA.Data.About
+@{
+    ViewData["Title"] = "CreateAbout";
+    Layout = "~/Views/AdminLayout/Layout.cshtml";
+}
+
+
+<form method="post"> @* Eğer get methodu ile post methodunun ismi aynı değilse asp-action ile ismini belirtiyoruz. Başka controller içindeyse asp-controller ile belritebiliriz. *@
+    <label>Başlık</label>
+    <input type="text" asp-for="Title" class="form-control" required/>
+    <br/>
+    <label>Açıklama</label>
+    <textarea  asp-for="Description" class="form-control" rows="5" required></textarea>
+    <br />
+    <label>Görsel</label>
+    <input type="text" asp-for="ImageUrl" class="form-control"required/>
+    <br />
+    <button class="btn btn-outline-dark">Kaydet</button>
+</form>

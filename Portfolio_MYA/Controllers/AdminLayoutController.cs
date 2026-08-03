@@ -8,5 +8,10 @@ namespace Portfolio_MYA.Controllers
         {
             return View();
         }
+
+        public PartialViewResult Head()
+        {
+            return PartialView();
+        }
     }
 }
